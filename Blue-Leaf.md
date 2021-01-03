@@ -15,5 +15,5 @@ Notable Blue Leaf Programs Backups
 * [Cubiquitous](https://www.khanacademy.org/computer-programming/i/4544134702497792?width=600&height=500)
 * [60 fun word puzzles](https://www.khanacademy.org/computer-programming/blueleafs-60-fun-word-puzzles/5564419061743616)
 * [OOP: Abstraction & Encapsulation](https://www.khanacademy.org/computer-programming/blueleafs-oop-abstraction-encapsulation/6080144182247424) ([OurJSEditor mirror](https://ourjseditor.com/program/cczBI_))
-* Subscribe page 
 * [Hand drawn font tutorial](https://www.khanacademy.org/computer-programming/spin-off-of-hand-drawn-font-tutorial/5076705314275328)
+* Subscribe page 
