@@ -10,7 +10,7 @@ Notable Blue Leaf Programs Backups
 * [Paddle Flipper](https://www.khanacademy.org/computer-programming/i/4673988765351936?width=600&height=600)
 * [Block Puzzle](https://www.khanacademy.org/computer-programming/i/6736101554651136)
 * [Move Over](https://www.khanacademy.org/computer-programming/i/3625538617?width=600&height=600)
-* Simon
+* [Simon](https://www.khanacademy.org/computer-programming/i/6594740494139392)
 * [Sokoban](https://www.khanacademy.org/computer-programming/spin-off-of-soko-ban-aka-sokoban/6030135574)
 * [Cubiquitous](https://www.khanacademy.org/computer-programming/i/4544134702497792?width=600&height=500)
 * [60 fun word puzzles](https://www.khanacademy.org/computer-programming/blueleafs-60-fun-word-puzzles/5564419061743616)
