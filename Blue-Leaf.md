@@ -5,7 +5,7 @@ Notable Blue Leaf Programs Backups
 * [Sketch ’N Collect](https://www.khanacademy.org/computer-programming/spin-off-of-sketch-n-collect/5448423090225152?width=600)
 * Drag the snakes
 * [Pipes](https://www.khanacademy.org/computer-programming/blueleafs-pipes/6190787857121280)
-* Mr. Blue
+* [Mr. Blue](https://www.khanacademy.org/computer-programming/i/4741769283567616)
 * [1010](https://www.khanacademy.org/computer-programming/blueleafs-1010/5374601732980736)
 * Paddle Flipper
 * Block Puzzle
