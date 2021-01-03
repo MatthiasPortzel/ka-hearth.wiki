@@ -12,7 +12,7 @@ Notable Blue Leaf Programs Backups
 * Move Over
 * Simon
 * [Sokoban](https://www.khanacademy.org/computer-programming/spin-off-of-soko-ban-aka-sokoban/6030135574)
-* Cubiquitous
+* [Cubiquitous](https://www.khanacademy.org/computer-programming/i/4544134702497792?width=600&height=500)
 * [60 fun word puzzles](https://www.khanacademy.org/computer-programming/blueleafs-60-fun-word-puzzles/5564419061743616)
 * [OOP: Abstraction & Encapsulation](https://www.khanacademy.org/computer-programming/blueleafs-oop-abstraction-encapsulation/6080144182247424) ([OurJSEditor mirror](https://ourjseditor.com/program/cczBI_))
 * Subscribe page 
