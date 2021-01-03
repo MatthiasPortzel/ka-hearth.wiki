@@ -1,3 +1,5 @@
+Links to the original (deleted) programs can be found [here](https://gist.github.com/MatthiasSaihttam/42cae9f08696876695d75747f4b969b3).
+
 Notable Blue Leaf Programs Backups
 
 * [Untangle](https://www.khanacademy.org/computer-programming/blueleafs-untangle/6377628985098240)
