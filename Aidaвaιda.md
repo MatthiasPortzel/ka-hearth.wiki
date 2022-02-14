@@ -1,3 +1,5 @@
+AudaBaida has an archive of his programs here: https://www.khanacademy.org/profile/kaid_1032811446261113956017273/projects
+
 * Lawrie The Bad (Good?) Dragon
 * [Monopoly: Electronic Banking](https://www.khanacademy.org/computer-programming/i/6342607038447616?width=600&height=600)
 * [The Gilded Dagger](https://www.khanacademy.org/computer-programming/i/5555040148127744)
